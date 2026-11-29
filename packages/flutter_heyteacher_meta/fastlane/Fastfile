@@ -124,7 +124,7 @@ lane :release do|options|
   if Dir.exist?("../example")
     sh("git add ../example/pubspec.yaml")
   end
-  sh("git commit -m \"build(release): new version #{version} which closes ##{currentBranch}\"")
+  sh("git commit -m \"build: new version #{version} which closes ##{currentBranch}\"")
   push_to_git_remote
   if options[:merge] == nil || options[:merge] == true
     forge_merge(currentBranch, options[:delete_branch] == nil || options[:delete_branch])
