@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_meta-7.10.5+197] - 2026-11-29
+
+### 🛠️ Build [7.10.5]
+
+- New version 7.10.5+197 which closes ([#494](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/494)) ([c2e89ea](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/c2e89ea94e74ed9fbb0e467d16b2f81b3dd680bf)) by **heyteacher**
+
+### 🚜 Refactor [7.10.5]
+
+- Don't skip close issue commit in CHANGELOG ([3785d3d](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/3785d3dd0a39660ffef7316250474ffbd0f4a96c)) by **heyteacher**
+
 ## [flutter_heyteacher_meta-7.10.4+196] - 2026-11-29
 
 ### 🚜 Refactor [7.10.4]
