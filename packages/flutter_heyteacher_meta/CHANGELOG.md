@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_meta-7.10.4+196] - 2026-11-29
+
+### 🚜 Refactor [7.10.4]
+
+- *(meta)* Update git-cliff configuration skipping `build(release)` and commit in fastlane release with `build(release)` ([d82b05e](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/d82b05e649b17f17a45f66e64841df45857823e8)) by **heyteacher**
+
 ## [flutter_heyteacher_meta-7.10.3+195] - 2026-11-27
 
 ### ⚙️ Miscellaneous Tasks [7.10.3]
