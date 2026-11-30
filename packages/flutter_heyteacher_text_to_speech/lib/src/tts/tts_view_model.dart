@@ -5,7 +5,7 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter_heyteacher_locale/flutter_heyteacher_locale.dart';
 import 'package:flutter_heyteacher_platform/flutter_heyteacher_platform.dart';
 import 'package:flutter_heyteacher_text_to_speech/src/tts/tts_data.dart';
-import 'package:flutter_tts/flutter_tts.dart';
+import 'package:flutter_tts_heyteacher/flutter_tts_heyteacher.dart';
 import 'package:intl/intl.dart';
 import 'package:logging/logging.dart';
 import 'package:shared_preferences/shared_preferences.dart';
