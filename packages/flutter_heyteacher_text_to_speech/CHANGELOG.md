@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_text_to_speech-4.1.3+169] - 2026-11-30
+
+### 🚜 Refactor [4.1.3]
+
+- *(meta)* Update git-cliff configuration skipping `build(release)` and commit in fastlane release with `build(release)` ([d82b05e](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/d82b05e649b17f17a45f66e64841df45857823e8)) by **heyteacher**
+- Use fork `flutter_tts_heyteacher` instead of `flutter_tts` which  migrate to Built-in Kotlin (AGP 9+ compatibility) ([71adfaa](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/71adfaa5acbe16d03364a86c14e3b92b9df8e65a)) by **heyteacher**
+
+### ⚙️ Miscellaneous Tasks [4.1.3]
+
+- Corrected getting of `flutter_heyteacher_meta` latest version in fastlane configuration ([1965fc2](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/1965fc2b193eb393e2871ae5acc206a894b314fa)) by **heyteacher**
+- Bump dependencies across packages ([7a54f12](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/7a54f12aacb2ebbc76a46698e8b5a217a7b58cf6)) by **heyteacher**
+- *(release)* New version 4.1.3+169 which closes ([#499](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/499)) ([d1fe078](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/d1fe078f42fd722f9eeb8db0067ecbd1a5a6f37e)) by **heyteacher**
+
 ## [flutter_heyteacher_text_to_speech-4.1.2+168] - 2026-11-23
 
 ### 🐛 Bug Fixes [4.1.2]
