@@ -94,7 +94,9 @@ class _LoggerScreenState
   /// Builds the UI for the logger screen.
   @override
   Widget build(BuildContext context) => Scaffold(
+    backgroundColor: Colors.transparent,
     appBar: AppBar(
+      backgroundColor: Colors.transparent,
       title: Text(FlutterHeyteacherLoggerLocalizations.of(context)!.logging),
     ),
     body: SafeArea(
@@ -109,7 +111,7 @@ class _LoggerScreenState
   Widget _buildFilterDropdown() => PinnedHeaderSliver(
     child: Container(
       padding: const EdgeInsets.only(bottom: 8, left: 8, right: 8),
-      color: ThemeViewModel.instance.colorScheme.onPrimary,
+      color: Colors.transparent,
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
@@ -238,28 +240,29 @@ class _LogEntryListTile extends StatelessWidget {
 
   /// Determines the background color for a log entry based on its [Level].
   static Color _backgroundColor(Level level) =>
-      switch (level) {
-        Level.SHOUT => ThemeViewModel.instance.themeBackgroundColor(
-          ThemeViewModel.instance.redColor,
-        ),
-        Level.SEVERE => ThemeViewModel.instance.themeBackgroundColor(
-          ThemeViewModel.instance.redColor,
-        ),
-        Level.WARNING => ThemeViewModel.instance.themeBackgroundColor(
-          ThemeViewModel.instance.orangeColor,
-        ),
-        Level.CONFIG => ThemeViewModel.instance.themeBackgroundColor(
-          ThemeViewModel.instance.orangeColor,
-        ),
-        Level.CONFIG => ThemeViewModel.instance.themeBackgroundColor(
-          ThemeViewModel.instance.yellowColor,
-        ),
-        Level.INFO => ThemeViewModel.instance.themeBackgroundColor(
-          ThemeViewModel.instance.greenColor,
-        ),
-        _ => ThemeViewModel.instance.themeBackgroundColor(
-          ThemeViewModel.instance.blueColor,
-        ),
-      } ??
-      ThemeViewModel.instance.blueColor;
+      (switch (level) {
+                Level.SHOUT => ThemeViewModel.instance.themeBackgroundColor(
+                  ThemeViewModel.instance.redColor,
+                ),
+                Level.SEVERE => ThemeViewModel.instance.themeBackgroundColor(
+                  ThemeViewModel.instance.redColor,
+                ),
+                Level.WARNING => ThemeViewModel.instance.themeBackgroundColor(
+                  ThemeViewModel.instance.orangeColor,
+                ),
+                Level.CONFIG => ThemeViewModel.instance.themeBackgroundColor(
+                  ThemeViewModel.instance.orangeColor,
+                ),
+                Level.CONFIG => ThemeViewModel.instance.themeBackgroundColor(
+                  ThemeViewModel.instance.yellowColor,
+                ),
+                Level.INFO => ThemeViewModel.instance.themeBackgroundColor(
+                  ThemeViewModel.instance.greenColor,
+                ),
+                _ => ThemeViewModel.instance.themeBackgroundColor(
+                  ThemeViewModel.instance.blueColor,
+                ),
+              } ??
+              ThemeViewModel.instance.blueColor)
+          .withValues(alpha: 0.4);
 }
