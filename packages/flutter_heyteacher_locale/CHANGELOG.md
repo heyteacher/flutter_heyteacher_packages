@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_locale-3.2.3+168] - 2026-11-30
+
+### 🛠️ Build [3.2.3]
+
+- Bump dependencies across packages ([87bc09f](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/87bc09f706ba416d42bf6c2609f95c35cf50c79c)) by **heyteacher**
+
+### 🚜 Refactor [3.2.3]
+
+- *(meta)* Update git-cliff configuration skipping `build(release)` and commit in fastlane release with `build(release)` ([d82b05e](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/d82b05e649b17f17a45f66e64841df45857823e8)) by **heyteacher**
+
+### ⚙️ Miscellaneous Tasks [3.2.3]
+
+- Corrected getting of `flutter_heyteacher_meta` latest version in fastlane configuration ([1965fc2](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/1965fc2b193eb393e2871ae5acc206a894b314fa)) by **heyteacher**
+- Bump dependencies across packages ([7a54f12](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/7a54f12aacb2ebbc76a46698e8b5a217a7b58cf6)) by **heyteacher**
+- *(release)* New version 3.2.3+168 which closes ([#501](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/501)) ([c4e214b](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/c4e214b2fd7c29495b3b96593a2b985ecd88a660)) by **heyteacher**
+
 ## [flutter_heyteacher_locale-3.2.2+167] - 2026-11-23
 
 ### 🐛 Bug Fixes [3.2.2]
