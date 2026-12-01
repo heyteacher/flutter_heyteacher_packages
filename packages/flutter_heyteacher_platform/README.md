@@ -23,7 +23,7 @@ The components in this packages are implemented following [`Model-View-ViewModel
 
 ## Usage
 
-Import the main library file to access the components:
+import the main library file to access the components:
 
 ```dart
 import 'package:flutter_heyteacher_platform/flutter_heyteacher_platform.dart';
