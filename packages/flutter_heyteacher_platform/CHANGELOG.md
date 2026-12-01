@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_platform-3.2.3+167] - 2026-12-01
+
+### 🛠️ Build [3.2.3]
+
+- New version 3.2.3+167 which closes ([#503](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/503)) ([14900a7](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/14900a757bd4c27e43d63b9266963b2f3340a6db)) by **heyteacher**
+
 ## [flutter_heyteacher_platform-3.2.3+166] - 2026-12-01
 
 ### 🛠️ Build [3.2.3]
