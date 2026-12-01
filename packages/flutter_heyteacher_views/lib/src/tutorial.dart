@@ -10,8 +10,8 @@ library;
 import 'dart:async';
 
 import 'package:app_tutorial_heyteacher/app_tutorial_heyteacher.dart';
-import 'package:flutter/material.dart';
 import 'package:logging/logging.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// A singleton class responsible for managing and displaying in-app tutorials.

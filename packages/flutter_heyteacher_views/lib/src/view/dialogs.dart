@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:flutter_heyteacher_views/src/theme/theme_view_model.dart';
 import 'package:flutter_heyteacher_views/src/view/progress_indicator.dart';
 import 'package:logging/logging.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Display a [SnackBar] (a brief message shown at the bottom of the
 /// screen).

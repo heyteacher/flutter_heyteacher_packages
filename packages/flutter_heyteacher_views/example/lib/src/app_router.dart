@@ -1,4 +1,3 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart';
 import 'package:flutter_heyteacher_views_example/src/adaptive_layout/adaptive_layout_screen.dart'
     show AdaptiveLayoutScreen;
@@ -18,6 +17,7 @@ import 'package:flutter_heyteacher_views_example/src/widgets/progress_indicator_
     show ProgressIndicatorScreen;
 import 'package:flutter_heyteacher_views_example/src/widgets/widgets_screen.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Defines the named routes and their corresponding paths for the application's
 /// navigation.

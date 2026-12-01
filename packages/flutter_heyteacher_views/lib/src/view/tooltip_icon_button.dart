@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
     show ThemeViewModel;
 import 'package:flutter_heyteacher_views/src/view/dialogs.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// An icon button that displays an informational dialog when tapped.
 ///

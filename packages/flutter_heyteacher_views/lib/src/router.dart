@@ -8,8 +8,8 @@
 ///   with a bottom navigation bar.
 library;
 
-import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Builds the navigation shell for the app by building a Scaffold, where child
 /// is placed in the body of the Scaffold.

@@ -1,13 +1,13 @@
 import 'dart:async';
 
 import 'package:equatable/equatable.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
     show
         DeleteCallback,
         MessageCallback,
         PagingSliverAnimatedState,
         ThemeViewModel;
+import 'package:material_ui/material_ui.dart';
 
 /// A screen that displays a paginated list of sample records.
 class PagingSliverAnimatedStateScreen extends StatefulWidget {
