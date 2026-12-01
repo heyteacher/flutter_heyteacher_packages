@@ -8,7 +8,6 @@ library;
 
 import 'dart:ui';
 
-import 'package:flutter/cupertino.dart';
 import 'package:flutter_heyteacher_locale/src/l10n/flutter_heyteacher_locale.dart';
 import 'package:flutter_heyteacher_locale/src/locale.dart';
 import 'package:flutter_heyteacher_platform/flutter_heyteacher_platform.dart';
@@ -203,24 +202,22 @@ class FormatterHelper {
     if (duration != null) {
       late FlutterHeyteacherLocaleLocalizations i10n;
       if (ContextHelper.context != null) {
-        i10n = FlutterHeyteacherLocaleLocalizations.of(
-          ContextHelper.context!,
-        )!;
+        i10n = FlutterHeyteacherLocaleLocalizations.of(ContextHelper.context!)!;
       } else {
         i10n = await FlutterHeyteacherLocaleLocalizations.delegate.load(
           const Locale('en'),
         );
       }
-      return '${duration.inHours > 0 && speakHours ? i10n.nHours(
-                      duration.inHours,
-                    ) : ''} '
-              '${i10n.nMinutes(
-                duration.inMinutes - (speakHours ? duration.inHours * 60 : 0),
-              )} '
-              '${speakSeconds ? i10n.nSeconds(
-                      duration.inSeconds - (duration.inMinutes * 60),
-                    ) : ''}'
-          .trim();
+      final hours = duration.inHours > 0 && speakHours
+          ? i10n.nHours(duration.inHours)
+          : '';
+      final minutes = i10n.nMinutes(
+        duration.inMinutes - (speakHours ? duration.inHours * 60 : 0),
+      );
+      final seconds = speakSeconds
+          ? i10n.nSeconds(duration.inSeconds - (duration.inMinutes * 60))
+          : '';
+      return '$hours $minutes $seconds'.trim();
     } else {
       return '';
     }
@@ -246,14 +243,17 @@ class FormatterHelper {
     if (milliseconds != null) {
       final duration = Duration(milliseconds: milliseconds.toInt());
       final numberFormat = NumberFormat('00');
-      return ''
-          "${showHoursIfZero || duration.inHours != 0 ? "${numberFormat.format(
-                  duration.inHours,
-                )}:" : ""}"
-          '${numberFormat.format(duration.inMinutes - (duration.inHours * 60))}'
-          "${showSeconds ? ":${numberFormat.format(
-                  duration.inSeconds - (duration.inMinutes * 60),
-                )}" : ""}";
+      final hours = showHoursIfZero || duration.inHours != 0
+          ? '${numberFormat.format(duration.inHours)}:'
+          : '';
+      final minutes = numberFormat.format(
+        duration.inMinutes - (duration.inHours * 60),
+      );
+      final secondsFormatted = numberFormat.format(
+        duration.inSeconds - (duration.inMinutes * 60),
+      );
+      final seconds = showSeconds ? ':$secondsFormatted' : '';
+      return '$hours $minutes $seconds';
     } else {
       return '';
     }
