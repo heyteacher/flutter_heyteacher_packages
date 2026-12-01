@@ -12,9 +12,9 @@ library;
 
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
     show ThemeViewModel;
+import 'package:material_ui/material_ui.dart';
 
 /// The theme mode button.
 class ThemeModeButton extends StatefulWidget {

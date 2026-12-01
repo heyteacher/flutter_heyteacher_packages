@@ -1,5 +1,4 @@
 import 'package:cloud_firestore/cloud_firestore.dart' show FirebaseException;
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_auth/flutter_heyteacher_auth.dart'
     show AuthRouterName, FlutterHeyteacherAuthLocalizations;
 import 'package:flutter_heyteacher_platform/flutter_heyteacher_platform.dart';
@@ -7,12 +6,13 @@ import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:logging/logging.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:mockito/annotations.dart';
 import 'package:mockito/mockito.dart';
 import 'package:shared_preferences_platform_interface/in_memory_shared_preferences_async.dart';
 import 'package:shared_preferences_platform_interface/shared_preferences_async_platform_interface.dart';
 
-// Import generated mocks
+// import generated mocks
 import 'widgets_test.mocks.dart';
 
 // Annotation for Mockito

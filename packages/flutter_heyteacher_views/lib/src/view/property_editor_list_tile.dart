@@ -1,7 +1,7 @@
 import 'package:collection/collection.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_locale/flutter_heyteacher_locale.dart';
 import 'package:flutter_heyteacher_views/src/view/generics_drop_down_menu.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A dropdown list tile that provides a dropdown menu to set a [T] property.
 class PropertyEditorListTile<T> extends StatefulWidget {

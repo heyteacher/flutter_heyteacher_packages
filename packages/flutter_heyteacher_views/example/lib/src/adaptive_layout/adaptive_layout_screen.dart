@@ -1,11 +1,11 @@
 import 'dart:async' show unawaited;
 
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
     show ThemeModeButton;
 import 'package:flutter_heyteacher_views_example/src/app_router.dart'
     show AppRouteName;
 import 'package:go_router/go_router.dart' show GoRouter;
+import 'package:material_ui/material_ui.dart';
 
 /// This Widget is the main application widget.
 class AdaptiveLayoutScreen extends StatelessWidget {

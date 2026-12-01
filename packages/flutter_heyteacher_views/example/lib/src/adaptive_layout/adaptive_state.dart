@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
     show AbstractAdaptiveState, AdaptiveState;
+import 'package:material_ui/material_ui.dart';
 
 /// This Widget is the main application widget.
 class AdaptiveStateScreen extends StatefulWidget {

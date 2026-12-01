@@ -1,8 +1,9 @@
 import 'dart:async';
 import 'dart:math';
+
 import 'package:equatable/equatable.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Callback that is invoked when an item is removed.
 typedef DeleteCallback = Future<void> Function(int index);
