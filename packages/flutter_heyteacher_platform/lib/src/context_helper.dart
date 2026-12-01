@@ -6,7 +6,7 @@
 /// of the codebase (e.g., business logic classes).
 library;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Context helper for get [BuildContext] outside widget, for example getting
 /// localization in business logic.
