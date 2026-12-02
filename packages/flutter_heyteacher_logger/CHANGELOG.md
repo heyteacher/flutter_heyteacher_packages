@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_logger-3.2.3+177] - 2026-12-02
+
+### 🛠️ Build [3.2.3]
+
+- New version 3.2.3+177 which closes ([#503](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/503)) ([5f2a71e](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/5f2a71ebb08ff044d94b1db0980c723e0efbe200)) by **heyteacher**
+
+### 🚜 Refactor [3.2.3]
+
+- Upgrade `flutter` to `3.50.1`, gradle to `9.5.0`  and migrate to standalone `material_ui` ([8c7c967](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/8c7c96792236d7d2ac2899a9a40eed3cc3398585)) by **heyteacher**
+
 ## [flutter_heyteacher_logger-3.2.2+176] - 2026-11-30
 
 ### 🚜 Refactor [3.2.2]
