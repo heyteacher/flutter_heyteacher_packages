@@ -2,11 +2,16 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
-## [flutter_heyteacher_locale-3.2.4+169] - 2026-12-01
+## [flutter_heyteacher_locale-3.2.4+169] - 2026-12-02
+
+### 🐛 Bug Fixes [3.2.4]
+
+- Remove spaces in `FormatHelper.formatDuration` + add `GlobalCupertinoLocalizations.delegate` ([0313736](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/031373621d9e2e20d1f0680a017e15f32d862563)) by **heyteacher**
 
 ### 🛠️ Build [3.2.4]
 
 - New version 3.2.4+169 which closes ([#503](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/503)) ([11bb2ee](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/11bb2ee9401ccfca138bcdf9e3511d268473938a)) by **heyteacher**
+- New version 3.2.4+169 which closes ([#503](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/503)) ([7fec13f](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/7fec13fe733e2b8d6f508e31b48753b8b1fdb8b9)) by **heyteacher**
 
 ### 🚜 Refactor [3.2.4]
 
