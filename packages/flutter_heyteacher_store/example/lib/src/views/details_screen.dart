@@ -1,6 +1,5 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_auth/flutter_heyteacher_auth.dart';
 import 'package:flutter_heyteacher_e2ee/flutter_heyteacher_e2ee.dart';
 import 'package:flutter_heyteacher_locale/flutter_heyteacher_locale.dart'
@@ -8,6 +7,7 @@ import 'package:flutter_heyteacher_locale/flutter_heyteacher_locale.dart'
 import 'package:flutter_heyteacher_store_example/src/store/track_store.dart';
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
     show ProgressIndicatorWidget;
+import 'package:material_ui/material_ui.dart';
 
 /// The home screen
 class DetailsScreen extends StatelessWidget {
