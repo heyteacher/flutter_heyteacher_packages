@@ -1,6 +1,5 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_auth/flutter_heyteacher_auth.dart'
     show AuthViewModel;
 import 'package:flutter_heyteacher_e2ee/src/e2ee/e2ee_view_model.dart'
@@ -13,6 +12,7 @@ import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
         ThemeViewModel,
         showConfirmCancelDialog,
         showSnackBar;
+import 'package:material_ui/material_ui.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
 import 'package:qr_flutter/qr_flutter.dart';
 
