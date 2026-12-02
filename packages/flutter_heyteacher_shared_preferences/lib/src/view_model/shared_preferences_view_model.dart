@@ -83,7 +83,6 @@ class SharedPreferencesViewModel {
   /// Sets boolean [value] for [key] in [SharedPreferences].
   ///
   /// If the [value] is null, the key is removed from [SharedPreferences].
-  // ignore: avoid_positional_boolean_parameters
   Future<void> setBool(String key, bool? value) =>
       _set<bool>(key, value, getBool, _sharedPrefs.setBool);
 
