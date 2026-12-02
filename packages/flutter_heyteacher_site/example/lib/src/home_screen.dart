@@ -1,4 +1,3 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_site/flutter_heyteacher_site.dart'
     show
         CookieConsentBanner,
@@ -9,6 +8,7 @@ import 'package:flutter_heyteacher_site/flutter_heyteacher_site.dart'
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
     show ThemeModeButton;
 import 'package:go_router/go_router.dart' show GoRouter;
+import 'package:material_ui/material_ui.dart';
 
 /// The home screen
 class HomeScreen extends StatefulWidget {

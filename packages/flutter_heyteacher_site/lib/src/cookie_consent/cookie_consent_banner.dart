@@ -1,5 +1,7 @@
 import 'dart:async';
 
+//
+// ignore: deprecated_member_use, migrate_design_widgets
 import 'package:flutter/material.dart';
 import 'package:flutter_cookie_consent/flutter_cookie_consent.dart';
 import 'package:flutter_cookie_consent/ui/flutter_cookie_consent_banner.dart';

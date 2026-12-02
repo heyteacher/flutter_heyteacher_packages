@@ -20,14 +20,15 @@ dependencies:
   flutter:
     sdk: flutter
   flutter_cookie_consent: ^1.1.0
-  flutter_heyteacher_firebase: ^2.1.0+155
-  flutter_heyteacher_locale: ^3.2.2+167
-  flutter_heyteacher_views: ^7.2.0+195
+  flutter_heyteacher_firebase: ^2.1.1+156
+  flutter_heyteacher_locale: ^3.2.4+169
+  flutter_heyteacher_views: ^8.0.0+196
   flutter_localizations:
     sdk: flutter
   intl: ^0.20.3
   logging: ^1.3.0
   markdown_widget_flutter_heyteacher: ^2.4.2+1
+  material_ui: ^1.12.0
   scroll_to_index: ^3.0.1
   updown_arrow_scroller_flutter_heyteacher: ^0.1.2
   url_launcher: ^6.3.3
@@ -37,7 +38,7 @@ dev_dependencies:
   flutter_heyteacher_meta: ^7.10.5+197
   flutter_test:
     sdk: flutter
-  very_good_analysis: ^11.0.0
+  very_good_analysis: ^11.1.0
 
 flutter:
   uses-material-design: true

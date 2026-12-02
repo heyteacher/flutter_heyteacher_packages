@@ -1,8 +1,6 @@
-import 'dart:async';
-
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_site/src/slide/slide_data.dart';
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The slide Sliver .
 class SlideSliver extends StatefulWidget {
@@ -174,12 +172,12 @@ class _AbstractSlideCarouselViewState
 
   void _next() {
     //debugPrint('${clock.now().toIso8601String()} <Timer.periodic>:');
-    unawaited(_controller.animateToItem(_nextIndex));
+    _controller.animateToItem(_nextIndex);
   }
 
   void _prev() {
     //debugPrint('${clock.now().toIso8601String()} <Timer.periodic>:');
-    unawaited(_controller.animateToItem(_prevIndex));
+    _controller.animateToItem(_prevIndex);
   }
 
   @override
