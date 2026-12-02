@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_platform-3.2.4+168] - 2026-12-02
+
+### 🐛 Bug Fixes [3.2.4]
+
+- Add `GlobalCupertinoLocalizations.delegate` ([349f4d6](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/349f4d6bfb053b8cc384c03b608c02a0ce19590a)) by **heyteacher**
+
+### 🛠️ Build [3.2.4]
+
+- New version 3.2.4+168 which closes ([#503](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/503)) ([50e8b8f](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/50e8b8fc82d934cd08e7194be097c7f4271f3d2d)) by **heyteacher**
+
 ## [flutter_heyteacher_platform-3.2.3+167] - 2026-12-01
 
 ### 🛠️ Build [3.2.3]
