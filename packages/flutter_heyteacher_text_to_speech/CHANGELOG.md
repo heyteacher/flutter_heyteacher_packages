@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_text_to_speech-4.1.4+170] - 2026-12-02
+
+### 🛠️ Build [4.1.4]
+
+- New version 4.1.4+170 which closes ([#503](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/503)) ([8c7edbd](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/8c7edbd4542b5fd6b0e4ad6542d01e24956e42a8)) by **heyteacher**
+
+### 🚜 Refactor [4.1.4]
+
+- Upgrade `flutter` to `3.50.1`, gradle to `9.5.0`  and migrate to standalone `material_ui` ([211b784](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/211b784af9ecddf6480adb7f0bb7da256e7a4d84)) by **heyteacher**
+
 ## [flutter_heyteacher_text_to_speech-4.1.3+169] - 2026-11-30
 
 ### 🚜 Refactor [4.1.3]
