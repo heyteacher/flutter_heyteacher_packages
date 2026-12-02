@@ -1,10 +1,10 @@
 import 'dart:async';
-import 'package:firebase_ui_auth/firebase_ui_auth.dart';
-import 'package:flutter/material.dart';
 
+import 'package:firebase_ui_auth/firebase_ui_auth.dart';
 import 'package:flutter_heyteacher_auth/src/auth_view_model.dart';
 import 'package:go_router/go_router.dart';
 import 'package:logging/logging.dart' show Logger;
+import 'package:material_ui/material_ui.dart';
 
 /// Defines the names for authentication-related routes.
 enum AuthRouterName {

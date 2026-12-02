@@ -1,6 +1,5 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_auth/flutter_heyteacher_auth.dart'
     show
         AccountListTile,
@@ -12,6 +11,7 @@ import 'package:flutter_heyteacher_logger/flutter_heyteacher_logger.dart'
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
     show ThemeViewModel, showSnackBar;
 import 'package:go_router/go_router.dart' show GoRoute, GoRouter;
+import 'package:material_ui/material_ui.dart';
 
 Future<void> main() async {
   // ensureInitialized

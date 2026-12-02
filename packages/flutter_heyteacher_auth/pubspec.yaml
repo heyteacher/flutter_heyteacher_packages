@@ -1,6 +1,6 @@
 name: flutter_heyteacher_auth
 description: "The flutter heyteacher package for authentication utilities: UI widgets, stream, sign in and sign out"
-version: 5.1.2+178
+version: 5.1.3+179
 repository: https://codeberg.org/heyteacher/flutter_heyteacher_packages/src/branch/main/packages/flutter_heyteacher_auth
 license: BSD 3-Clause
 issue_tracker: https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues
@@ -17,6 +17,7 @@ resolution: workspace
 
 dependencies:
   clock: ^1.1.3
+  cupertino_ui: ^1.1.7
   firebase_auth: ^7.1.0
   firebase_auth_mocks: ^0.16.0
   firebase_remote_config: ^7.1.0
@@ -25,15 +26,15 @@ dependencies:
   flutter:
     sdk: flutter
   flutter_heyteacher_firebase: ^2.1.0+155
-  flutter_heyteacher_locale: ^3.2.2+167
-  flutter_heyteacher_platform: ^3.2.2+165
-  flutter_heyteacher_views: ^7.2.0+195
+  flutter_heyteacher_locale: ^3.2.4+169
+  flutter_heyteacher_platform: ^3.2.3+167
+  flutter_heyteacher_views: ^8.0.0+196
   flutter_localizations:
     sdk: flutter
-  go_router: ^18.1.4
+  go_router: ^18.1.5
   intl: ^0.20.3
   logging: ^1.3.0
-
+  material_ui: ^1.12.0
 dev_dependencies:
   flutter_heyteacher_meta: ^7.10.5+197
   flutter_test:
