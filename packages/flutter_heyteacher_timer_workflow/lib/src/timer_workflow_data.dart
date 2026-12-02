@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_timer_workflow/src/timer_workflow.dart';
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Represents the possible states of a [TimerWorkflow].
 enum WorkflowStatus {
