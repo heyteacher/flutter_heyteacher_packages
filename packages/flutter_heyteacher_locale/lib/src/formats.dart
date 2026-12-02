@@ -253,7 +253,7 @@ class FormatterHelper {
         duration.inSeconds - (duration.inMinutes * 60),
       );
       final seconds = showSeconds ? ':$secondsFormatted' : '';
-      return '$hours $minutes $seconds';
+      return '$hours$minutes$seconds';
     } else {
       return '';
     }
