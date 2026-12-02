@@ -1,5 +1,7 @@
 import 'dart:async';
 
+import 'package:cupertino_ui/cupertino_ui.dart'
+    show GlobalCupertinoLocalizations;
 import 'package:flutter_heyteacher_locale/flutter_heyteacher_locale.dart';
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
     show ThemeViewModel;
@@ -47,6 +49,7 @@ class MyApp extends StatelessWidget {
       localizationsDelegates: const [
         FlutterHeyteacherLocaleLocalizations.delegate,
         GlobalMaterialLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
         GlobalWidgetsLocalizations.delegate,
       ],
       supportedLocales: LocaleViewModel.instance.supportedLocales,
