@@ -1,6 +1,7 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart'
+    show GlobalCupertinoLocalizations;
 import 'package:flutter_heyteacher_charts_example/src/bar_chart_example_card.dart';
 import 'package:flutter_heyteacher_charts_example/src/candlestick_chart_example_card.dart';
 import 'package:flutter_heyteacher_charts_example/src/line_chart_example_card.dart';
@@ -12,7 +13,9 @@ import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
         ScreenSize,
         ThemeModeButton,
         ThemeViewModel;
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:flutter_localizations/flutter_localizations.dart'
+    show GlobalWidgetsLocalizations;
+import 'package:material_ui/material_ui.dart';
 
 Future<void> main() async {
   // ensureInitialized
@@ -71,18 +74,10 @@ class _MyHomePageState extends State<_MyHomePage> {
       child: AdaptiveWrap(
         crossAxisCount: crossAxisCount,
         children: const [
-          Column(
-            children: [ExampleLineChart(), Divider()],
-          ),
-          Column(
-            children: [ExampleBarChart(), Divider()],
-          ),
-          Column(
-            children: [ExampleScatterChart(), Divider()],
-          ),
-          Column(
-            children: [ExampleCandlestickChart(), Divider()],
-          ),
+          Column(children: [ExampleLineChart(), Divider()]),
+          Column(children: [ExampleBarChart(), Divider()]),
+          Column(children: [ExampleScatterChart(), Divider()]),
+          Column(children: [ExampleCandlestickChart(), Divider()]),
         ],
       ),
     ),

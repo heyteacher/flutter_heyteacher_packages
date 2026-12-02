@@ -1,8 +1,8 @@
 import 'dart:math';
 
 import 'package:equatable/equatable.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_charts/flutter_heyteacher_charts.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A generic data item for a chart, representing a point with x and y
 /// coordinates.

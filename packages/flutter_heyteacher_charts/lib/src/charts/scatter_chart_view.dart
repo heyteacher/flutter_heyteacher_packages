@@ -1,7 +1,7 @@
 import 'package:fl_chart/fl_chart.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_charts/flutter_heyteacher_charts.dart';
 import 'package:flutter_heyteacher_charts/src/charts/chart_view.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A chart widget that displays data as a scatter plot of individual points.
 ///
