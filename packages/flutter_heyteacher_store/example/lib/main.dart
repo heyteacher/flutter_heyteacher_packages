@@ -2,7 +2,6 @@ import 'dart:async';
 
 import 'package:fake_cloud_firestore/fake_cloud_firestore.dart'
     show FakeFirebaseFirestore;
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_auth/flutter_heyteacher_auth.dart'
     show AuthViewModel;
 import 'package:flutter_heyteacher_e2ee/flutter_heyteacher_e2ee.dart'
@@ -17,6 +16,7 @@ import 'package:flutter_heyteacher_store_example/src/views/list_screen.dart'
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
     show ThemeViewModel;
 import 'package:go_router/go_router.dart' show GoRoute, GoRouter;
+import 'package:material_ui/material_ui.dart';
 
 Future<void> main() async {
   // ensureInitialized

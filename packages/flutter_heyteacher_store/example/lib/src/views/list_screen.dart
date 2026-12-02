@@ -1,6 +1,5 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_locale/flutter_heyteacher_locale.dart'
     show FormatterHelper;
 import 'package:flutter_heyteacher_store_example/src/data/base_track_data.dart';
@@ -9,6 +8,7 @@ import 'package:flutter_heyteacher_store_example/src/store/track_store.dart'
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
     show ThemeModeButton;
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The list screen
 class ListScreen extends StatefulWidget {
