@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_store-6.0.2+1062] - 2026-12-02
+
+### 🛠️ Build [6.0.2]
+
+- New version 6.0.2+1062 which closes ([#503](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/503)) ([3c7de48](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/3c7de48657776d60fb02efec18378e7270389267)) by **heyteacher**
+
+### 🚜 Refactor [6.0.2]
+
+- *(meta)* Update git-cliff configuration skipping `build(release)` and commit in fastlane release with `build(release)` ([d82b05e](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/d82b05e649b17f17a45f66e64841df45857823e8)) by **heyteacher**
+- Upgrade `flutter` to `3.50.1`, gradle to `9.5.0`  and migrate to standalone `material_ui` ([f31469d](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/f31469dc0477740e13f5e7395c88e9cffe0d6620)) by **heyteacher**
+
+### ⚙️ Miscellaneous Tasks [6.0.2]
+
+- Corrected getting of `flutter_heyteacher_meta` latest version in fastlane configuration ([1965fc2](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/1965fc2b193eb393e2871ae5acc206a894b314fa)) by **heyteacher**
+- Bump dependencies across packages ([7a54f12](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/7a54f12aacb2ebbc76a46698e8b5a217a7b58cf6)) by **heyteacher**
+
 ## [flutter_heyteacher_store-6.0.1+1061] - 2026-11-23
 
 ### 🐛 Bug Fixes [6.0.1]
