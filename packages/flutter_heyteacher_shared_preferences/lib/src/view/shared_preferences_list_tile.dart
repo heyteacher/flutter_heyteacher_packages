@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_shared_preferences/flutter_heyteacher_shared_preferences.dart'
     show SharedPreferencesViewModel;
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Property editor list tile for bike tracking settings.
 class SharedPreferencesListTile<T> extends StatelessWidget {
