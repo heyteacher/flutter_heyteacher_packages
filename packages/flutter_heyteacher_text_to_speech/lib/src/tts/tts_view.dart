@@ -1,12 +1,12 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_locale/flutter_heyteacher_locale.dart'
     show FlutterHeyteacherLocaleLocalizations;
 import 'package:flutter_heyteacher_text_to_speech/src/l10n/flutter_heyteacher_text_to_speech.dart';
 import 'package:flutter_heyteacher_text_to_speech/src/tts/tts_view_model.dart';
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
     show GenericsDropDownMenu;
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// A list tile widget with a switch to enable or disable Text-To-Speech (TTS).

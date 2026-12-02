@@ -1,6 +1,7 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart'
+    show GlobalCupertinoLocalizations;
 import 'package:flutter_heyteacher_locale/flutter_heyteacher_locale.dart';
 import 'package:flutter_heyteacher_text_to_speech/flutter_heyteacher_text_to_speech.dart'
     show
@@ -11,10 +12,8 @@ import 'package:flutter_heyteacher_text_to_speech/flutter_heyteacher_text_to_spe
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
     show ProgressIndicatorWidget, ThemeViewModel;
 import 'package:flutter_localizations/flutter_localizations.dart'
-    show
-        GlobalCupertinoLocalizations,
-        GlobalMaterialLocalizations,
-        GlobalWidgetsLocalizations;
+    show GlobalWidgetsLocalizations;
+import 'package:material_ui/material_ui.dart';
 
 Future<void> main() async {
   // ensureInitialized
@@ -57,8 +56,8 @@ class MyApp extends StatelessWidget {
         FlutterHeyteacherLocaleLocalizations.delegate,
         FlutterHeyteacherTextToSpeechLocalizations.delegate,
         GlobalMaterialLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
         GlobalCupertinoLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
       ],
       supportedLocales: LocaleViewModel.instance.supportedLocales,
       locale: localeAsyncSnapshot.data,
@@ -78,18 +77,13 @@ class _MyHomePageState extends State<_MyHomePage> {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(
-      title: const Text('Flutter Heyteacher Text to Speech'),
-    ),
+    appBar: AppBar(title: const Text('Flutter Heyteacher Text to Speech')),
     body: Padding(
       padding: const EdgeInsets.only(top: 8, left: 8, right: 8),
       child: Column(
         spacing: 8,
         children: [
-          const Padding(
-            padding: EdgeInsets.all(8),
-            child: LocaleWrap(),
-          ),
+          const Padding(padding: EdgeInsets.all(8), child: LocaleWrap()),
           const Divider(height: 1, color: Colors.white24),
           const TTSEnableChoiceListTile(),
           const Divider(height: 1, color: Colors.white24),
