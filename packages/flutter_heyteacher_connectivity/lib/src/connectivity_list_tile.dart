@@ -1,8 +1,8 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_connectivity/src/connectivity_view_model.dart';
 import 'package:flutter_heyteacher_connectivity/src/l10n/flutter_heyteacher_connectivity.dart';
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
     show FutureStreamBuilder, ThemeViewModel;
+import 'package:material_ui/material_ui.dart';
 
 /// The list tile which show connectivity status.
 class ConnectivityListTile extends StatelessWidget {
