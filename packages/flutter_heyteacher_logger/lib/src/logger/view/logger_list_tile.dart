@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_logger/flutter_heyteacher_logger.dart';
 import 'package:flutter_heyteacher_platform/flutter_heyteacher_platform.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A list tile that provides navigation to the [LoggerScreen].
 ///

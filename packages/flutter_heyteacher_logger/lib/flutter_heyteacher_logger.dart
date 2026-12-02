@@ -12,10 +12,10 @@
 ///   logs to Firebase Analytics.
 library;
 
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_logger/src/logger/view/logger_list_tile.dart';
 import 'package:flutter_heyteacher_logger/src/logger/view/logger_screen.dart';
 import 'package:flutter_heyteacher_logger/src/logger/view_model/logger_view_model.dart';
+import 'package:material_ui/material_ui.dart';
 
 export 'src/l10n/flutter_heyteacher_logger.dart'
     show FlutterHeyteacherLoggerLocalizations;

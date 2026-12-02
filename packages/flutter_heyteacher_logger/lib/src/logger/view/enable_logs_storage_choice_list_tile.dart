@@ -1,6 +1,5 @@
 import 'dart:async' show unawaited;
 
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_locale/flutter_heyteacher_locale.dart'
     show FlutterHeyteacherLocaleLocalizations;
 import 'package:flutter_heyteacher_logger/flutter_heyteacher_logger.dart'
@@ -9,6 +8,7 @@ import 'package:flutter_heyteacher_logger/src/l10n/flutter_heyteacher_logger.dar
     show FlutterHeyteacherLoggerLocalizations;
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
     show ProgressIndicatorWidget;
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// A card widget with a [Switch] to enable or disable the storage of logs
