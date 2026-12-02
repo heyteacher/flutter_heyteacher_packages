@@ -1,12 +1,12 @@
 import 'dart:async' show unawaited;
 
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_locale/flutter_heyteacher_locale.dart'
     show FlutterHeyteacherLocaleLocalizations;
 import 'package:flutter_heyteacher_logger/flutter_heyteacher_logger.dart';
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
     show GenericsDropDownMenu;
 import 'package:logging/logging.dart' show Level;
+import 'package:material_ui/material_ui.dart';
 
 /// A list tile widget that provides a dropdown menu to set the application's
 /// logging level.

@@ -1,8 +1,5 @@
 import 'dart:async';
 
-// import 'package:firebase_auth_mocks/firebase_auth_mocks.dart'
-//     show MockFirebaseAuth, MockUser;
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_locale/flutter_heyteacher_locale.dart'
     show FlutterHeyteacherLocaleLocalizations;
 //import 'package:flutter_heyteacher_auth/auth.dart' show AuthViewModel;
@@ -18,6 +15,7 @@ import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
     show ThemeViewModel;
 import 'package:go_router/go_router.dart' show GoRoute, GoRouter;
 import 'package:logging/logging.dart' show Level, Logger;
+import 'package:material_ui/material_ui.dart';
 
 Future<void> main() async {
   // ensureInitialized
@@ -65,9 +63,7 @@ class MyApp extends StatelessWidget {
         GoRoute(
           path: '/',
           builder: (context, state) => const _MyHomePage(),
-          routes: [
-            LoggingRouter.builder(),
-          ],
+          routes: [LoggingRouter.builder()],
         ),
       ],
     ),
@@ -92,9 +88,7 @@ class _MyHomePageState extends State<_MyHomePage> {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(
-      title: const Text('Flutter Heyteacher Logger'),
-    ),
+    appBar: AppBar(title: const Text('Flutter Heyteacher Logger')),
     body: Padding(
       padding: const EdgeInsets.only(top: 8, left: 8, right: 8),
       child: Column(
