@@ -1,8 +1,11 @@
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart'
+    show GlobalCupertinoLocalizations;
 import 'package:flutter_heyteacher_locale/flutter_heyteacher_locale.dart';
 import 'package:flutter_heyteacher_timer_workflow/flutter_heyteacher_timer_workflow.dart';
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:flutter_localizations/flutter_localizations.dart'
+    show GlobalWidgetsLocalizations;
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   // ensureInitialized
@@ -25,8 +28,8 @@ class MyApp extends StatelessWidget {
     localizationsDelegates: const [
       FlutterHeyteacherTimerWorkflowLocalizations.delegate,
       GlobalMaterialLocalizations.delegate,
-      GlobalWidgetsLocalizations.delegate,
       GlobalCupertinoLocalizations.delegate,
+      GlobalWidgetsLocalizations.delegate,
     ],
   );
 }

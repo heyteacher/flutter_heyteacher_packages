@@ -3,7 +3,7 @@ description: "Flutter Heyteacher Timer Workflow example app."
 
 publish_to: "none"
 
-version: 1.0.0+1
+version: 2.2.1+2
 
 environment:
   sdk: ^3.13.3
@@ -12,6 +12,7 @@ resolution: workspace
 
 dependencies:
   cupertino_icons: ^2.0.0
+  cupertino_ui: ^1.1.7
   flutter:
     sdk: flutter
   flutter_heyteacher_locale:
@@ -24,11 +25,12 @@ dependencies:
     path: ../../flutter_heyteacher_views
   flutter_localizations:
     sdk: flutter
+  material_ui: ^1.12.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  very_good_analysis: ^11.0.0
+  very_good_analysis: ^11.1.0
 
 flutter:
   uses-material-design: true
