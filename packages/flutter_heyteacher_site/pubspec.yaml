@@ -17,6 +17,7 @@ resolution: workspace
 
 dependencies:
   clock: ^1.1.3
+  cupertino_ui: ^1.1.7
   flutter:
     sdk: flutter
   flutter_cookie_consent: ^1.1.0
