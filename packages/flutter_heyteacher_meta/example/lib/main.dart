@@ -1,8 +1,8 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_meta/flutter_heyteacher_meta.dart'
     show FakePubspecVersion, PubspecVersionCommand;
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   runApp(const MyApp());
