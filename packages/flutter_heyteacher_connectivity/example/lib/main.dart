@@ -1,12 +1,15 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart'
+    show GlobalCupertinoLocalizations;
 import 'package:flutter_heyteacher_connectivity/flutter_heyteacher_connectivity.dart';
 import 'package:flutter_heyteacher_locale/flutter_heyteacher_locale.dart'
     show FlutterHeyteacherLocaleLocalizations, LocaleViewModel, LocaleWrap;
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
     show ThemeViewModel;
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:flutter_localizations/flutter_localizations.dart'
+    show GlobalWidgetsLocalizations;
+import 'package:material_ui/material_ui.dart';
 
 Future<void> main() async {
   // ensureInitialized
@@ -49,8 +52,8 @@ class MyApp extends StatelessWidget {
         FlutterHeyteacherConnectivityLocalizations.delegate,
         FlutterHeyteacherLocaleLocalizations.delegate,
         GlobalMaterialLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
         GlobalCupertinoLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
       ],
     ),
   );
@@ -66,9 +69,7 @@ class _MyHomePage extends StatefulWidget {
 class _MyHomePageState extends State<_MyHomePage> {
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(
-      title: const Text('Flutter Heyteacher Connectivity'),
-    ),
+    appBar: AppBar(title: const Text('Flutter Heyteacher Connectivity')),
     body: Padding(
       padding: const EdgeInsets.only(top: 8, left: 8, right: 8),
       child: Column(
@@ -76,10 +77,7 @@ class _MyHomePageState extends State<_MyHomePage> {
           const Divider(height: 1, color: Colors.white24),
           const ConnectivityListTile(),
           const Divider(height: 1, color: Colors.white24),
-          const Padding(
-            padding: EdgeInsets.all(8),
-            child: LocaleWrap(),
-          ),
+          const Padding(padding: EdgeInsets.all(8), child: LocaleWrap()),
           const Divider(height: 1, color: Colors.white24),
           Expanded(
             child: Center(
