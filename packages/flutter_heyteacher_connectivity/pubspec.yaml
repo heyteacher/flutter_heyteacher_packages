@@ -16,6 +16,7 @@ environment:
 resolution: workspace
 
 dependencies:
+  cupertino_ui: ^1.1.7
   flutter:
     sdk: flutter
   flutter_heyteacher_views: ^8.0.0+196
@@ -24,8 +25,8 @@ dependencies:
   internet_connection_checker_plus: ^3.1.2
   intl: ^0.20.3
   logging: ^1.3.0
-
   material_ui: ^1.12.0
+  
 dev_dependencies:
   flutter_heyteacher_meta: ^7.10.5+197
   flutter_test:
