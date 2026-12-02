@@ -1,6 +1,5 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_site/flutter_heyteacher_site.dart'
     show
         FlutterHeyteacherSiteLocalizations;
@@ -12,6 +11,7 @@ import 'package:flutter_heyteacher_site_example/src/videos_screen.dart';
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
     show ThemeViewModel;
 import 'package:go_router/go_router.dart' show GoRoute, GoRouter;
+import 'package:material_ui/material_ui.dart';
 
 Future<void> main() async {
   // ensureInitialized

@@ -1,8 +1,8 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_heyteacher_site/flutter_heyteacher_site.dart'
     show SlideData, SlideSliver;
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
     show ThemeModeButton;
+import 'package:material_ui/material_ui.dart';
 
 /// The home screen
 class SlidesScreen extends StatelessWidget {

@@ -1,12 +1,12 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_heyteacher_locale/flutter_heyteacher_locale.dart'
     show LocaleViewModel;
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart';
 import 'package:markdown_widget_flutter_heyteacher/config/all.dart';
 import 'package:markdown_widget_flutter_heyteacher/widget/all.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:scroll_to_index/scroll_to_index.dart';
 import 'package:updown_arrow_scroller_flutter_heyteacher/updown_arrow_scroller_flutter_heyteacher.dart'
     show UpDownArrowScroller;
