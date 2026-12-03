@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_logger-3.2.4+178] - 2026-12-03
+
+### 🛠️ Build [3.2.4]
+
+- New version 3.2.4+178 which closes ([#522](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/522)) ([690b093](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/690b09375e5c2f43557c7f216cb706f800d4e043)) by **heyteacher**
+
+### 🚜 Refactor [3.2.4]
+
+- Upgrade gradle to `9.5.0` ([022ae67](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/022ae67572a520d9ffe6531e054695b0e0babe19)) by **heyteacher**
+
+### ⚙️ Miscellaneous Tasks [3.2.4]
+
+- Upgrade equatable to ^3.0.0 across packages overriding dependency in `flutter_heyteacher_store` ([9c407c4](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/9c407c4cd65964aa440142fb8ef6e1e612bd36e8)) by **heyteacher**
+
 ## [flutter_heyteacher_logger-3.2.3+177] - 2026-12-02
 
 ### 🛠️ Build [3.2.3]
