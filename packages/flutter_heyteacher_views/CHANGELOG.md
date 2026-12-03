@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_views-8.0.1+197] - 2026-12-03
+
+### 🛠️ Build [8.0.1]
+
+- New version 8.0.1+197 which closes ([#522](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/522)) ([19f94ca](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/19f94cab8e101c400288f9de4d4174e14d652394)) by **heyteacher**
+
+### ⚙️ Miscellaneous Tasks [8.0.1]
+
+- Upgrade equatable to ^3.0.0 across packages overriding dependency in `flutter_heyteacher_store` ([36da2f7](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/36da2f78c0e4d42f837b6fc659b15f7cbc833e38)) by **heyteacher**
+
 ## [flutter_heyteacher_views-8.0.0+196] - 2026-12-01
 
 ### 🛠️ Build [8.0.0]
