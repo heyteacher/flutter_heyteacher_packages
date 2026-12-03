@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_shared_preferences-1.1.2+7] - 2026-12-03
+
+### 🛠️ Build [1.1.2]
+
+- New version 1.1.2+7 which closes ([#522](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/522)) ([b59c143](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/b59c1431c34e19580aa5d323d6e867edc71d9624)) by **heyteacher**
+
+### ⚙️ Miscellaneous Tasks [1.1.2]
+
+- Upgrade equatable to ^3.0.0 across packages overriding dependency in `flutter_heyteacher_store` ([68b9c16](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/68b9c16fe491a548b9dbd35352875021c700c314)) by **heyteacher**
+
 ## [flutter_heyteacher_shared_preferences-1.1.1+6] - 2026-12-02
 
 ### 🛠️ Build [1.1.1]
