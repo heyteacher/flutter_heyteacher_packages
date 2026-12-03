@@ -22,7 +22,7 @@ dependencies:
     sdk: flutter
   flutter_heyteacher_platform: ^3.2.4+168
   flutter_heyteacher_text_to_speech: ^4.1.4+170
-  flutter_heyteacher_views: ^8.0.0+196
+  flutter_heyteacher_views: ^8.0.1+197
   flutter_localizations:
     sdk: flutter
   intl: ^0.20.3
