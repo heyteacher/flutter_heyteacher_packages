@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_store-6.0.3+1063] - 2026-12-03
+
+### 🛠️ Build [6.0.3]
+
+- New version 6.0.3+1063 which closes ([#522](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/522)) ([4761ded](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/4761dedcb094f65bfe81dc41e41fb7be19503844)) by **heyteacher**
+
+### 🚜 Refactor [6.0.3]
+
+- Upgrade gradle to `9.5.0` ([022ae67](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/022ae67572a520d9ffe6531e054695b0e0babe19)) by **heyteacher**
+
+### ⚙️ Miscellaneous Tasks [6.0.3]
+
+- Upgrade equatable to ^3.0.0 across packages overriding dependency in `flutter_heyteacher_store` ([b2061dd](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/b2061ddca20e846d77c5014102add652f48d6764)) by **heyteacher**
+
 ## [flutter_heyteacher_store-6.0.2+1062] - 2026-12-02
 
 ### 🛠️ Build [6.0.2]
