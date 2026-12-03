@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_charts-3.0.6+127] - 2026-12-03
+
+### 🛠️ Build [3.0.6]
+
+- New version 3.0.6+127 which closes ([#522](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/522)) ([a41e0c0](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/a41e0c0e19af77b53a267da13f1f3b0e5c45f83e)) by **heyteacher**
+
+### 🚜 Refactor [3.0.6]
+
+- Upgrade gradle to `9.5.0` ([022ae67](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/022ae67572a520d9ffe6531e054695b0e0babe19)) by **heyteacher**
+
 ## [flutter_heyteacher_charts-3.0.5+126] - 2026-12-02
 
 ### 🛠️ Build [3.0.5]
