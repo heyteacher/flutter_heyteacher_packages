@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_text_to_speech-4.1.5+171] - 2026-12-08
+
+### 🛠️ Build [4.1.5]
+
+- New version 4.1.5+171 which closes ([#530](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/530)) ([78ed0d2](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/78ed0d2c8dbd1619a513d78a93060aae1f9b796c)) by **heyteacher**
+
+### ⚙️ Miscellaneous Tasks [4.1.5]
+
+- Bump internal package dependencies across workspace ([7668459](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/7668459df17e1228d6d27cfb8e86e847df418a45)) by **heyteacher**
+- Update dependencies ([b5545fa](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/b5545faf83538d72c4b0ee8633fafa02867eb173)) by **heyteacher**
+
 ## [flutter_heyteacher_text_to_speech-4.1.4+170] - 2026-12-02
 
 ### 🛠️ Build [4.1.4]
