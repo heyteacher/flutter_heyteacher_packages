@@ -2,6 +2,21 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_site-2.1.2+139] - 2026-12-08
+
+### 🐛 Bug Fixes [2.1.2]
+
+- Add `cupertino_ui` dependencies ([8ea305e](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/8ea305ef54bea38d263fda7b5a27cc65ad1baf30)) by **heyteacher**
+
+### 🛠️ Build [2.1.2]
+
+- New version 2.1.2+139 which closes ([#531](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/531)) ([e1b15b6](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/e1b15b6ada5379bc904a0404f77734ba80317a75)) by **heyteacher**
+
+### ⚙️ Miscellaneous Tasks [2.1.2]
+
+- Bump internal package dependencies across workspace ([7668459](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/7668459df17e1228d6d27cfb8e86e847df418a45)) by **heyteacher**
+- Update dependencies ([cfadb74](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/cfadb74fd7aa03800e2be334b8867ab845346dad)) by **heyteacher**
+
 ## [flutter_heyteacher_site-2.1.1+138] - 2026-12-02
 
 ### 🛠️ Build [2.1.1]
