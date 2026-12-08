@@ -1,6 +1,6 @@
 name: flutter_heyteacher_site
 description: "A set of standardized UI components and utilities for building websites and landing pages within the HeyTeacher ecosystem"
-version: 2.1.1+138
+version: 2.1.2+139
 repository: https://codeberg.org/heyteacher/flutter_heyteacher_packages/src/branch/main/packages/flutter_heyteacher_site
 license: BSD 3-Clause
 issue_tracker: https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues
@@ -17,21 +17,21 @@ resolution: workspace
 
 dependencies:
   clock: ^1.1.3
-  cupertino_ui: ^1.1.7
+  cupertino_ui: ^1.1.8
   flutter:
     sdk: flutter
   flutter_cookie_consent: ^1.1.0
   flutter_heyteacher_firebase: ^2.1.1+156
   flutter_heyteacher_locale: ^3.2.4+169
-  flutter_heyteacher_views: ^8.0.1+197
+  flutter_heyteacher_views: ^8.0.2+198
   flutter_localizations:
     sdk: flutter
   intl: ^0.20.3
   logging: ^1.3.0
-  markdown_widget_flutter_heyteacher: ^2.4.2+1
-  material_ui: ^1.12.0
+  markdown_widget_flutter_heyteacher: ^2.4.3+1
+  material_ui: ^1.13.0
   scroll_to_index: ^3.0.1
-  updown_arrow_scroller_flutter_heyteacher: ^0.1.2
+  updown_arrow_scroller_flutter_heyteacher: ^0.1.3
   url_launcher: ^6.3.3
   video_player: ^2.14.1
 
