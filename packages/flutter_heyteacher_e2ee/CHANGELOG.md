@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_e2ee-3.3.4+186] - 2026-12-12
+
+### 🛠️ Build [3.3.4]
+
+- New version 3.3.4+186 which closes ([#537](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/537)) ([05db101](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/05db101901296f275f249a43e1dacb4de68d2233)) by **heyteacher**
+
+### ⚙️ Miscellaneous Tasks [3.3.4]
+
+- Bump internal package dependencies across workspace ([7668459](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/7668459df17e1228d6d27cfb8e86e847df418a45)) by **heyteacher**
+- Update dependencies ([52fb564](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/52fb564fe0da28e737abdea72a79b9da988a1c2f)) by **heyteacher**
+- Bump dependency versions in `pubspec.yaml` with `webcrypto 0.6.4`  and  `boring 0.6.0` ([eddc5fc](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/eddc5fca86df01b040aad92abde756ca838a97cf)) by **heyteacher**
+
 ## [flutter_heyteacher_e2ee-3.3.3+185] - 2026-12-03
 
 ### 🛠️ Build [3.3.3]
