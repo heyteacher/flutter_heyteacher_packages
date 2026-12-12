@@ -26,7 +26,6 @@ void showSnackBar({
   Duration duration = const Duration(seconds: 5),
   bool persist = false,
   bool showClose = false,
-  String? actionLabel,
   SnackBarAction? action,
   bool error = false,
 }) => context != null && context.mounted
@@ -165,19 +164,11 @@ Future<bool> showConfirmCancelDialog<ObjectParamType>({
       } catch (error, stackTrace) {
         errorRaised = true;
         message = error.toString();
-        logger.severe(
-          '(showConfirmCancelDialog): error',
-          error,
-          stackTrace,
-        );
+        logger.severe('(showConfirmCancelDialog): error', error, stackTrace);
         rethrow;
       } finally {
         if (context.mounted && message != null) {
-          showSnackBar(
-            context: context,
-            message: message,
-            error: errorRaised,
-          );
+          showSnackBar(context: context, message: message, error: errorRaised);
         }
       }
     } else {
