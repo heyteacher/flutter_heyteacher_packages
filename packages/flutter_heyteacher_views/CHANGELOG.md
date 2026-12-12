@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_views-8.0.3+199] - 2026-12-12
+
+### 🛠️ Build [8.0.3]
+
+- New version 8.0.3+199 which closes ([#535](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/535)) ([ccfdec9](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/ccfdec9dd73fe73c5985e332ec8ca4728c42fd28)) by **heyteacher**
+
+### 🚜 Refactor [8.0.3]
+
+- Remove unused `actionLabel` parameter  from `showSnackBar` ([5e54ac5](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/5e54ac5c8df17bc72510bba981b4fc2e4a2b045b)) by **heyteacher**
+
 ## [flutter_heyteacher_views-8.0.2+198] - 2026-12-08
 
 ### 🛠️ Build [8.0.2]
