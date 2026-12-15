@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_charts-3.0.7+128] - 2026-12-15
+
+### 🛠️ Build [3.0.7]
+
+- New version 8.0.4+200 which closes ([#539](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/539)) ([dec9953](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/dec9953e46c812b548192c1765600379a5310cfc)) by **heyteacher**
+- New version 3.0.7+128 which closes ([#540](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/540)) ([13aec32](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/13aec3227c336ca5c18a8f7080b291456ef27eb3)) by **heyteacher**
+
+### ⚙️ Miscellaneous Tasks [3.0.7]
+
+- Bump internal package dependencies across workspace ([7668459](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/7668459df17e1228d6d27cfb8e86e847df418a45)) by **heyteacher**
+- Update dependencies ([52fb564](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/52fb564fe0da28e737abdea72a79b9da988a1c2f)) by **heyteacher**
+
 ## [flutter_heyteacher_charts-3.0.6+127] - 2026-12-03
 
 ### 🛠️ Build [3.0.6]
