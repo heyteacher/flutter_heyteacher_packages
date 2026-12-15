@@ -337,10 +337,7 @@ abstract class ChartView extends StatelessWidget {
     child: SideTitleWidget(
       meta: meta,
       child: Padding(
-        padding: EdgeInsets.only(
-          right: rotate ? 0 : 4.0,
-          top: rotate ? 4.0 : 0,
-        ),
+        padding: const EdgeInsets.only(right: 0, top: 8),
         child: Text(
           formatterAxisY(0, value),
           style: TextStyle(color: formatterColorAxisY(value), fontSize: 10),
