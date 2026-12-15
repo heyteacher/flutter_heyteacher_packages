@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_views-8.0.4+200] - 2026-12-15
+
+### 🛠️ Build [8.0.4]
+
+- New version 8.0.4+200 which closes ([#539](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/539)) ([dec9953](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/dec9953e46c812b548192c1765600379a5310cfc)) by **heyteacher**
+
+### 🎨 Styling [8.0.4]
+
+- *(view)* Correct padding of `iconData` in `TableView` ([3598183](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/3598183d72e9f246b13821721b4f2456da420f15)) by **heyteacher**
+
 ## [flutter_heyteacher_views-8.0.3+199] - 2026-12-12
 
 ### 🛠️ Build [8.0.3]
