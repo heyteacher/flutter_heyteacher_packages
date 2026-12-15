@@ -125,10 +125,7 @@ abstract class TableView extends StatelessWidget {
   /// Builds a table row with the given cells.
   TableRow buildTableRow({
     required BuildContext context,
-    Iterable<TableCellData> cells = const [
-      TableCellData(),
-      TableCellData(),
-    ],
+    Iterable<TableCellData> cells = const [TableCellData(), TableCellData()],
   }) => TableRow(
     children: [
       Row(
@@ -144,7 +141,7 @@ abstract class TableView extends StatelessWidget {
             Align(
               alignment: Alignment.centerRight,
               child: Padding(
-                padding: const EdgeInsets.only(top: 2, bottom: 2),
+                padding: const EdgeInsets.only(top: 2, bottom: 2, right: 4),
                 child: Icon(
                   cells.elementAt(0).iconData,
                   color: cells.elementAt(0).color,
@@ -180,7 +177,7 @@ abstract class TableView extends StatelessWidget {
               Align(
                 alignment: Alignment.centerRight,
                 child: Padding(
-                  padding: const EdgeInsets.only(top: 2, bottom: 2),
+                  padding: const EdgeInsets.only(top: 2, bottom: 2, left: 4),
                   child: Icon(
                     cells.elementAt(1).iconData,
                     color: cells.elementAt(1).color,
