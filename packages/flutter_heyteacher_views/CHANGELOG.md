@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_views-8.0.5+201] - 2026-12-16
+
+### 🛠️ Build [8.0.5]
+
+- New version 8.0.5+201 which closes ([#545](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/545)) ([39e9dd0](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/39e9dd0aca4dd4cd8457fc08a8285b37fda152b1)) by **heyteacher**
+
+### 🚜 Refactor [8.0.5]
+
+- Update theme mode selector layout showing default ([774fe9b](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/774fe9b3fbe32951a9419c29bdddfebd8d0c34a6)) by **heyteacher**
+
+### 🎨 Styling [8.0.5]
+
+- Show `SegmentedButton` in  `PropertyEditorListTile` if values are less than 5 elements, otherwise show drop down ([3cd1c5e](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/3cd1c5eb8b7e73dab5eff8783546432ec8d3401b)) by **heyteacher**
+
 ## [flutter_heyteacher_views-8.0.4+200] - 2026-12-15
 
 ### 🛠️ Build [8.0.4]
