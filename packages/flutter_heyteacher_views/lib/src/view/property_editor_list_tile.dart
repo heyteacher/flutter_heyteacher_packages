@@ -80,13 +80,40 @@ class _PropertyEditorListTileState<T> extends State<PropertyEditorListTile<T>> {
             : _defaultValueLabel ?? '',
       ),
     ),
-    trailing: widget._values.firstOrNull is bool
+    trailing: _showSwitch
         ? Switch(
             value: _value as bool? ?? false,
             onChanged: (value) {
               widget._onSelected(value as T?, index: null);
               _value = value as T?;
               setState(() {});
+            },
+          )
+        : _showSegmentButtons
+        ? SegmentedButton<T?>(
+            emptySelectionAllowed: true,
+            showSelectedIcon: false,
+            style: ButtonStyle(
+              shape: WidgetStateProperty.all<RoundedRectangleBorder>(
+                RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
+              ),
+            ),
+            segments: widget._values
+                .mapIndexed(
+                  (index, value) => ButtonSegment<T>(
+                    value: value,
+                    label: Text(
+                      widget._labels?.elementAt(index) ?? value.toString(),
+                    ),
+                  ),
+                )
+                .toList(),
+            selected: <T>{?_value},
+            onSelectionChanged: (newSelection) async {
+              if (newSelection.isNotEmpty && newSelection.first != null) {
+                setState(() => _value = newSelection.first);
+                widget._onSelected(newSelection.first);
+              }
             },
           )
         : GenericsDropDownMenu<T>(
@@ -105,4 +132,8 @@ class _PropertyEditorListTileState<T> extends State<PropertyEditorListTile<T>> {
             initialSelection: _value,
           ),
   );
+
+  bool get _showSegmentButtons => widget._values.length <= 4;
+
+  bool get _showSwitch => widget._values.firstOrNull is bool;
 }
