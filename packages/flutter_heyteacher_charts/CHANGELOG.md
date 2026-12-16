@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [flutter_heyteacher_charts-3.0.8+129] - 2026-12-16
+
+### 🐛 Bug Fixes [3.0.8]
+
+- Increase default axis reserved size and add font size to alternative Y axis labels ([9f461a6](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/9f461a693e8c718ccde942f5c688bca3db78e9eb)) by **heyteacher**
+
+### 🛠️ Build [3.0.8]
+
+- New version 3.0.8+129 which closes ([#543](https://codeberg.org/heyteacher/flutter_heyteacher_packages/issues/543)) ([50f0196](https://codeberg.org/heyteacher/flutter_heyteacher_packages/commit/50f0196cd7bc5b073cc013b04aa2f7810bfe2711)) by **heyteacher**
+
 ## [flutter_heyteacher_charts-3.0.7+128] - 2026-12-15
 
 ### 🛠️ Build [3.0.7]
