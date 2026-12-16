@@ -12,6 +12,7 @@ library;
 
 import 'dart:async';
 
+import 'package:flutter_heyteacher_locale/flutter_heyteacher_locale.dart';
 import 'package:flutter_heyteacher_views/flutter_heyteacher_views.dart'
     show ThemeViewModel;
 import 'package:material_ui/material_ui.dart';
@@ -19,9 +20,7 @@ import 'package:material_ui/material_ui.dart';
 /// The theme mode button.
 class ThemeModeButton extends StatefulWidget {
   /// Creates the theme mode button.
-  const ThemeModeButton({
-    super.key,
-  });
+  const ThemeModeButton({super.key});
 
   @override
   State<ThemeModeButton> createState() => _ThemeModeButtonState();
@@ -48,9 +47,7 @@ class _ThemeModeButtonState extends State<ThemeModeButton> {
     setState(() {});
     unawaited(_themeStreamSubscription?.cancel());
     _themeStreamSubscription = ThemeViewModel.instance.themeStream.listen(
-      (
-        event,
-      ) => setState(() {}),
+      (event) => setState(() {}),
     );
   }
 
@@ -112,53 +109,45 @@ class ThemeModeListTileState<T extends StatefulWidget> extends State<T> {
     setState(() {});
     unawaited(_themeStreamSubscription?.cancel());
     _themeStreamSubscription = ThemeViewModel.instance.themeStream.listen(
-      (
-        event,
-      ) => setState(() => _themeMode = event.themeMode),
+      (event) => setState(() => _themeMode = event.themeMode),
     );
   }
 
   @override
   Widget build(BuildContext context) => ListTile(
     leading: const Icon(Icons.contrast),
-    title: Wrap(
-      alignment: WrapAlignment.center,
-      spacing: 2,
-      children: [
-        SegmentedButton<ThemeMode?>(
-          emptySelectionAllowed: true,
-          showSelectedIcon: false,
-          style: ButtonStyle(
-            shape: WidgetStateProperty.all<RoundedRectangleBorder>(
-              RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(8),
-              ),
-            ),
-          ),
-          segments: <ButtonSegment<ThemeMode>>[
-            ButtonSegment<ThemeMode>(
-              value: ThemeMode.system,
-              label: Text(ThemeMode.system.name),
-            ),
-            ButtonSegment<ThemeMode>(
-              value: ThemeMode.dark,
-              label: Text(ThemeMode.dark.name),
-              icon: const Icon(
-                Icons.dark_mode,
-              ),
-            ),
-            ButtonSegment<ThemeMode>(
-              value: ThemeMode.light,
-              label: Text(ThemeMode.light.name),
-              icon: const Icon(
-                Icons.light_mode,
-              ),
-            ),
-          ],
-          selected: <ThemeMode>{_themeMode ?? ThemeMode.system},
-          onSelectionChanged: onSelected,
+    subtitle: Text(
+      FlutterHeyteacherLocaleLocalizations.of(
+        context,
+      )!.defaultValue(ThemeMode.system.name),
+    ),
+    title: const Text(' '),
+    trailing: SegmentedButton<ThemeMode?>(
+      emptySelectionAllowed: true,
+      showSelectedIcon: false,
+      style: ButtonStyle(
+        shape: WidgetStateProperty.all<RoundedRectangleBorder>(
+          RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
+        ),
+      ),
+      segments: <ButtonSegment<ThemeMode>>[
+        ButtonSegment<ThemeMode>(
+          value: ThemeMode.system,
+          label: Text(ThemeMode.system.name),
+        ),
+        ButtonSegment<ThemeMode>(
+          value: ThemeMode.dark,
+          label: Text(ThemeMode.dark.name),
+          icon: const Icon(Icons.dark_mode),
+        ),
+        ButtonSegment<ThemeMode>(
+          value: ThemeMode.light,
+          label: Text(ThemeMode.light.name),
+          icon: const Icon(Icons.light_mode),
         ),
       ],
+      selected: <ThemeMode>{_themeMode ?? ThemeMode.system},
+      onSelectionChanged: onSelected,
     ),
   );
 
